@@ -32,12 +32,12 @@ Make sure you have the following installed:
 
 - [Go](https://go.dev/dl/) — use the version required by asm2's go.mod
 - [Git](https://git-scm.com/)
-- [asm2](https://github.com/KisuraWSP/asm2)
+- [asm2](https://github.com/ASM2LANG/asm2)
 
 Clone and compile the asm2 compiler:
 
 ```bash
-git clone https://github.com/KisuraWSP/asm2.git
+git clone https://github.com/ASM2LANG/asm2.git
 cd asm2
 go build -o lang .
 ```
